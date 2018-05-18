@@ -12,3 +12,5 @@ cd REPONAME
 makepkg -sri
 
 ***
+
+$t4rt::G33kM0d3
