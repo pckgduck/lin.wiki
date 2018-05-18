@@ -7,7 +7,7 @@ cd ~/AUR
 
 git clone
 
-cd REPO
+cd REPONAME
 
 makepkg -sri
 
