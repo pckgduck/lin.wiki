@@ -1,4 +1,6 @@
-
+***
+**some  commands**
+cat /etc/os-release
 
 ***
 **INSTALL PCKG FROM AUR**
